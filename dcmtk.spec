@@ -4,7 +4,7 @@
 %define devname		%mklibname dcmtk -d
 
 Name:		dcmtk
-Version:	3.7.0
+Version:	3.7.1
 Release:	1
 Summary:	DICOM libraries and applications
 Group:		System/Libraries
