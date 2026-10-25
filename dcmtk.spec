@@ -22,6 +22,11 @@ BuildRequires:	pkgconfig(sndfile)
 BuildRequires:	pkgconfig(zlib)
 BuildRequires:	wrap-devel
 
+# DCMTKConfig.cmake calls find_package(SNDFILE) and find_package(LIBCHARSET)
+# inside if(). Those Find modules are not installed, and nothing provides them.
+# libsndfile is still linked, so the ELF dependency stays.
+%global __requires_exclude %{?__requires_exclude:%{__requires_exclude}|}^\\(cmake\\(sndfile\\) or cmake\\(SNDFILE\\)\\)$|^\\(cmake\\(libcharset\\) or cmake\\(LIBCHARSET\\)\\)$
+
 %description
 DCMTK is a collection of libraries and applications implementing large parts
 the DICOM standard. It includes software for examining, constructing
