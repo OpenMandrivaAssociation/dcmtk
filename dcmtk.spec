@@ -5,11 +5,11 @@
 
 Name:		dcmtk
 Version:	3.7.1
-Release:	1
+Release:	2
 Summary:	DICOM libraries and applications
 Group:		System/Libraries
 License:	BSD and MIT
-URL:		https://dcmtk.org/en/dcmtk/
+URL:		https://dcmtk.org/challenge?next=%2Fen%2Fdcmtk%2F
 Source0:	https://dicom.offis.de/download/dcmtk/dcmtk%(echo %{version} |sed -e 's,\.,,g')/dcmtk-%{version}.tar.gz
 Patch0:		dcmtk-3.6.9-fix_installation_paths.patch
 BuildRequires:	cmake ninja
